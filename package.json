@@ -1,29 +1,20 @@
 {
-  "name": "my-app",
+  "name": "bits-ui-collapsible-repro",
   "private": true,
-  "version": "0.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "prepare": "svelte-kit sync || echo ''",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+    "check": "svelte-kit sync && svelte-check"
   },
   "devDependencies": {
-    "@dnd-kit/abstract": "beta",
-    "@dnd-kit/collision": "beta",
-    "@dnd-kit/dom": "beta",
-    "@dnd-kit/helpers": "beta",
-    "@dnd-kit/svelte": "beta",
-    "@sveltejs/adapter-auto": "^7.0.1",
-    "@sveltejs/kit": "^2.59.1",
-    "@sveltejs/vite-plugin-svelte": "^7.1.1",
-    "svelte": "^5.55.5",
-    "svelte-check": "^4.4.8",
-    "typescript": "^6.0.3",
-    "vite": "^8.0.10"
+    "@sveltejs/adapter-auto": "^6.1.1",
+    "@sveltejs/kit": "^2.55.0",
+    "@sveltejs/vite-plugin-svelte": "^6.2.4",
+    "svelte": "^5.54.0",
+    "svelte-check": "^4.4.5",
+    "vite": "^7.3.1"
   },
   "dependencies": {
     "@thisux/sveltednd": "^0.4.1"
